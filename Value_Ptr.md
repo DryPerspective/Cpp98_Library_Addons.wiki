@@ -2,6 +2,8 @@ A `dp::value_ptr` is a pointer to an object on the free-store which confers valu
 
 The intended purpose of `dp::value_ptr` is to allow classes which manage certain dynamically allocated objects to gain the correct semantics on their implicitly-generated copy operations. Put snappily, to "automatically deep copy" any resource to enable the user to write easy rule-of-zero classes which manage dynamically allocated objects. One possible situation where this is needed is when dealing with Borland C++Builder library classes, which are required by Borland's compiler to be dynamically allocated, but may need to behave with the same copy semantics of stack-allocated resources.
 
+Note that a `dp::value_ptr` is not polymorphism-aware and will only create copies of the static/declared type that it holds. This will lead to slicing if a `dp::value_ptr` manages a base-class pointer to some derived class object. Library object [`dp::poly_value_ptr`]() is polymorphism-aware and will function correctly in this case.
+
 ## Features
 
 |                                                                                |                                                               |
