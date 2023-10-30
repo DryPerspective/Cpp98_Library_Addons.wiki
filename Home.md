@@ -5,4 +5,5 @@ A collection of tools for the C++98 library project, compatible with ISO C++98 b
 ## List of Features
 
 * [`cow_ptr`](https://github.com/DryPerspective/Cpp98_Library_Addons/wiki/Cow_Ptr) - A reference-counted, copy-on-write smart pointer.
-* [`value_ptr`](https://github.com/DryPerspective/Cpp98_Library_Addons/wiki/Value_Ptr) - A pointer to provide value semantics for a dynamically allocated object.
+* [`value_ptr`](https://github.com/DryPerspective/Cpp98_Library_Addons/wiki/Value_Ptr) - A smart pointer to provide value semantics for a dynamically allocated object.
+* [`poly_value_ptr`](https://github.com/DryPerspective/Cpp98_Library_Addons/wiki/Poly_Value_Ptr) - A smart pointer to provide value semantics for a dynamically allocated polymorphic object.
