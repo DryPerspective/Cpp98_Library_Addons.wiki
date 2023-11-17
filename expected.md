@@ -1,0 +1,1 @@
+A C++17 compatible analogue of `std::expected`, matching the same interface as the standard version. This is an update to the C++98 library expected and cannot be used in the same TU as that class.
