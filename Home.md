@@ -11,4 +11,5 @@ A collection of tools for the C++98 library project, compatible with ISO C++98 b
 
 **C++17 Updated Tools:**
 
+* [`DEFER`](https://github.com/DryPerspective/Cpp98_Library_Addons/wiki/Defer) - A macro to automatically execute code on scope exit.
 * [`expected`](https://github.com/DryPerspective/Cpp98_Library_Addons/wiki/expected) - A C++17 compatible `std::expected`
