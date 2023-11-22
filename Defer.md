@@ -2,7 +2,7 @@ Header `defer.h` contains a macro `DEFER` which allows particular expression to 
 
 Note that due to the limitations of C++98, `DEFER` cannot capture any function-local variables. It can only be used to execute stateless or globally available code. In the event that some function local object must be cleaned up, a RAII object such as a smart pointer is likely the superior choice. However, there is still a wide area of use for `DEFER`, especially when writing code which interfaces with C and which uses globally-available functions to perform cleanup.
 
-Note that unlike the other headers in this library, `defer.h` does not depend on any other part of the C++98 standard library project and can be added to projects fully standalone.
+The C++17 version of defer does not have this restriction. It can safely and accurately capture local variables (by reference), meaning that tasks can be flexibly deferred. For error-handling purposes, the C++17 version also treats all deferred code as non-throwing, as the purpose of defer is to execute this code in the case that there is an active exception. If an exception is thrown when executing deferred code, the program will terminate. The C++17 version also includes a class `defer` which can accept a callable directly.
 
 ## Sample Code
 
